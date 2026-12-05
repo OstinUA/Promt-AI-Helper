@@ -11,5 +11,5 @@
 [chore]      - Прочие изменения, которые не касаются исходного кода или тестов (например, обновление .gitignore).
 [revert]     - Откат предыдущего коммита.
 
-The template was used correctly [Approved]
+Nice find! Definitely fits the list well. Clean entry and right on point, appreciate the PR.
 The template was used incorrectly [Rejected]
